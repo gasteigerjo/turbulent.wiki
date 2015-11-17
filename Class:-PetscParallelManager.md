@@ -1,5 +1,4 @@
 ### Memeber method: *communicatePressure*
-####  *ParallelBoundaryIterator*
 
 ####  *PressureBufferFillStencil*
 	 
