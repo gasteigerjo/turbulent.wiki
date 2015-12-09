@@ -6,6 +6,8 @@ Some helpful tips to make your life with git easier. Add anything you find usefu
 
 The commit messages can have a title and a body. The title shouldn't be longer than 50 characters and it is nice to have a description of the commit in the body. To do that, simply write `git commit` (without the `-m` flag). Your favorite editor will open and you can write your commit message. You can separate the title from the body with a blank line in between. Vi at least will also tell you if your title is too long. [Read more.](http://chris.beams.io/posts/git-commit/)
 
+Note: it would be also nice to have all the important descriptions and notes on GitHub instead of e.g. facebook messages. We could use the commit messages or GitHub issues for this! ;-)
+
 ## Branching model
 
 It is good to have a main master branch that works and small branches for features under development and debugging. Read more about ["a successful Git branching model"](http://nvie.com/posts/a-successful-git-branching-model/) and [how to use branches](http://www.git-tower.com/learn/git/ebook/command-line/branching-merging/branching-can-change-your-life)
